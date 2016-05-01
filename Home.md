@@ -1,6 +1,9 @@
 # Welcome to the dot_sarah
 
 
+Le lancement du client se fait via le script powershell starting_script.
+
+
 ## Plugin utilisé dans le cadre du projet DOT (Domotique office Tools)
 
 * dot_météo : Affichage a l’écran de la météo
