@@ -1,4 +1,4 @@
-Phrase utilisé :
+Type de phrases utilisés:
 
 * Affiche moi la météo
 * je veux la météo
