@@ -1,0 +1,19 @@
+Type de phrases utilisées : 
+
+* Sarah raconte-moi une histoire 
+* Sarah que c'est il passé la semaine dernière
+
+```xml
+<grammar version="1.0" xml:lang="fr-FR" mode="voice"  root="ruleDot_meteo" xmlns="http://www.w3.org/2001/06/grammar" tag-format="semantics/1.0">
+  <rule id="ruleDot_meteo" scope="public">
+    <tag>out.action=new Object(); </tag>
+    <item>Sarah</item> 
+    <one-of>
+      <item>Que c'est t'il passé la semaine dernière</item>
+      <item>Raconte moi une histoire</item>
+    </one-of>
+    <tag>out.action._attributes.uri="http://127.0.0.1:8080/sarah/dot_histoire";</tag>
+  </rule>
+</grammar>
+
+```
